@@ -16,7 +16,7 @@ Web personal en valencià, construïda amb HTML i CSS i preparada per a GitHub P
 3. Obri el port 8000 des de la pestanya **Ports**.
 
 ## Publicació
-El workflow `.github/workflows/pages.yml` publica automàticament la branca `main` en GitHub Pages quan es fa un nou commit.
+Abans del primer desplegament, entra en **Settings → Pages**, selecciona **GitHub Actions** com a font (*Build and deployment*) i guarda. Després, el workflow `.github/workflows/pages.yml` publica automàticament la branca `main` en GitHub Pages quan es fa un nou commit.
 
 ## Canva
 La infografia original es pot obrir i editar des de [Canva](https://www.canva.com/d/UeVtr_cYKwU39WS).
