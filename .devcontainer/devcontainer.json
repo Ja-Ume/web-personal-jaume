@@ -1,0 +1,11 @@
+{
+  "name": "Web personal de Jaume",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "forwardPorts": [8000],
+  "postCreateCommand": "python3 -m http.server 8000 >/tmp/web-jaume.log 2>&1 &",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ecmel.vscode-html-css", "ritwickdey.LiveServer"]
+    }
+  }
+}
