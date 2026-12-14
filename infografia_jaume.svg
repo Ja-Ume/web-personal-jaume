@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="794" height="1123" viewBox="0 0 794 1123" role="img" aria-labelledby="title desc">
+<title id="title">Així soc, Jaume</title><desc id="desc">Infografia personal amb estudis, aficions, família, mascotes, videojocs, jocs de taula i reptes.</desc>
+<rect width="794" height="1123" fill="#101827"/>
+<circle cx="780" cy="0" r="160" fill="#1b2a40"/><circle cx="-25" cy="1010" r="150" fill="#1b2a40"/>
+<rect x="50" y="46" width="260" height="34" rx="17" fill="#55e0c1"/>
+<text x="180" y="68" text-anchor="middle" fill="#101827" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">PERFIL PERSONAL / SMX</text>
+<text x="50" y="155" fill="#f4f7fb" font-family="Arial,sans-serif" font-size="54" font-weight="800">AIXÍ SOC</text>
+<text x="50" y="214" fill="#ff8b72" font-family="Arial,sans-serif" font-size="54" font-weight="800">JAUME</text>
+<text x="50" y="250" fill="#aebdce" font-family="Arial,sans-serif" font-size="17">Tecnologia, videojocs, jocs de taula i curiositat.</text>
+<g font-family="Arial,sans-serif">
+<rect x="50" y="280" width="215" height="72" rx="13" fill="#1b2a40"/><text x="70" y="322" fill="#55e0c1" font-size="32" font-weight="800">16</text><text x="70" y="341" fill="#aebdce" font-size="10" font-weight="700">ANYS</text>
+<rect x="289" y="280" width="215" height="72" rx="13" fill="#1b2a40"/><text x="309" y="322" fill="#ff8b72" font-size="32" font-weight="800">220+</text><text x="309" y="341" fill="#aebdce" font-size="10" font-weight="700">JOCS DE TAULA</text>
+<rect x="528" y="280" width="215" height="72" rx="13" fill="#1b2a40"/><text x="548" y="322" fill="#f4c96b" font-size="32" font-weight="800">3</text><text x="548" y="341" fill="#aebdce" font-size="10" font-weight="700">GATS</text>
+</g>
+<g font-family="Arial,sans-serif">
+<rect x="50" y="378" width="335" height="143" rx="14" fill="#1b2a40"/><rect x="70" y="397" width="7" height="18" rx="3" fill="#55e0c1"/><text x="89" y="412" fill="#f4f7fb" font-size="15" font-weight="700">QUI SOC?</text>
+<text x="70" y="445" fill="#c5d0dc" font-size="13"><tspan x="70" dy="0">Soc Jaume Rubio Pindado i estudie</tspan><tspan x="70" dy="20">Sistemes Microinformàtics i Xarxes</tspan><tspan x="70" dy="20">(SMX). M’interessa la tecnologia i crear</tspan><tspan x="70" dy="20">coses aprenent a programar.</tspan></text>
+<rect x="409" y="378" width="335" height="143" rx="14" fill="#1b2a40"/><rect x="429" y="397" width="7" height="18" rx="3" fill="#f4c96b"/><text x="448" y="412" fill="#f4f7fb" font-size="15" font-weight="700">FAMÍLIA I MASCOTES</text>
+<text x="429" y="445" fill="#c5d0dc" font-size="13"><tspan x="429" dy="0">Tinc un germà menut i tres gats:</tspan><tspan x="429" dy="20">Ximo · blanc · 1 any</tspan><tspan x="429" dy="20">Federico · gris fosc · 6 mesos</tspan><tspan x="429" dy="20">Ona · 13 anys</tspan></text>
+<rect x="50" y="539" width="335" height="151" rx="14" fill="#1b2a40"/><rect x="70" y="558" width="7" height="18" rx="3" fill="#ff8b72"/><text x="89" y="573" fill="#f4f7fb" font-size="15" font-weight="700">EL MEU MÓN</text>
+<text x="70" y="606" fill="#c5d0dc" font-size="13"><tspan x="70" dy="0">M’agraden els videojocs —sobretot tower</tspan><tspan x="70" dy="20">defense, roguelite i indies—, els jocs de</tspan><tspan x="70" dy="20">taula, fer llistes de qualsevol tema i la</tspan><tspan x="70" dy="20">música, especialment Michael Jackson i Eminem.</tspan></text>
+<rect x="409" y="539" width="335" height="151" rx="14" fill="#1b2a40"/><rect x="429" y="558" width="7" height="18" rx="3" fill="#55e0c1"/><text x="448" y="573" fill="#f4f7fb" font-size="15" font-weight="700">VIDEOJOCS FAVORITS</text>
+<g fill="#c5d0dc" font-size="13"><text x="449" y="607">1  Sunset Overdrive</text><text x="449" y="628">2  Super Meat Boy</text><text x="449" y="649">3  SpeedRunners</text><text x="449" y="670">4  PVZGW2 · 5  Enter the Gungeon</text></g>
+<rect x="50" y="708" width="335" height="151" rx="14" fill="#1b2a40"/><rect x="70" y="727" width="7" height="18" rx="3" fill="#f4c96b"/><text x="89" y="742" fill="#f4f7fb" font-size="15" font-weight="700">ESTUDIS I INTERESSOS</text>
+<text x="70" y="775" fill="#c5d0dc" font-size="13"><tspan x="70" dy="0">Estudie SMX perquè m’interessen les pàgines</tspan><tspan x="70" dy="20">web, la programació i el desenvolupament</tspan><tspan x="70" dy="20">de videojocs. També veig molt de potencial</tspan><tspan x="70" dy="20">en la intel·ligència artificial.</tspan></text>
+<rect x="409" y="708" width="335" height="151" rx="14" fill="#1b2a40"/><rect x="429" y="727" width="7" height="18" rx="3" fill="#ff8b72"/><text x="448" y="742" fill="#f4f7fb" font-size="15" font-weight="700">JOCS DE TAULA FAVORITS</text>
+<g fill="#c5d0dc" font-size="13"><text x="449" y="776">1  Escacs</text><text x="449" y="797">2  War Chest</text><text x="449" y="818">3  Splendor</text><text x="449" y="839">4  Catán · 5  Stratego</text></g>
+<rect x="50" y="877" width="335" height="142" rx="14" fill="#1b2a40"/><rect x="70" y="896" width="7" height="18" rx="3" fill="#55e0c1"/><text x="89" y="911" fill="#f4f7fb" font-size="15" font-weight="700">UN REPTE PERSONAL</text>
+<text x="70" y="944" fill="#c5d0dc" font-size="13"><tspan x="70" dy="0">Vull completar el 106% de Super Meat Boy,</tspan><tspan x="70" dy="20">el meu segon videojoc favorit. És un repte</tspan><tspan x="70" dy="20">exigent que m’he proposat aconseguir.</tspan></text>
+<rect x="409" y="877" width="335" height="142" rx="14" fill="#1b2a40"/><rect x="429" y="896" width="7" height="18" rx="3" fill="#f4c96b"/><text x="448" y="911" fill="#f4f7fb" font-size="15" font-weight="700">MIRANT AL FUTUR</text>
+<text x="429" y="944" fill="#c5d0dc" font-size="13"><tspan x="429" dy="0">Vull aprendre i fer el màxim que puga per</tspan><tspan x="429" dy="20">contribuir a canviar el món. Crec que la IA</tspan><tspan x="429" dy="20">té molt de potencial i moltes aplicacions.</tspan></text>
+</g>
+<line x1="50" y1="1050" x2="744" y2="1050" stroke="#304056"/>
+<text x="50" y="1075" fill="#8ea0b5" font-family="Arial,sans-serif" font-size="10">PROJECTE PERSONAL · INFOGRAFIA</text><text x="744" y="1075" text-anchor="end" fill="#55e0c1" font-family="Arial,sans-serif" font-size="10" font-weight="700">SMX / 2026</text>
+</svg>
